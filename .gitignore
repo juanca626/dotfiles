@@ -1,0 +1,15 @@
+# Ignorar archivos de sistema y caché
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.cache
+
+# Ignorar archivos generados por Matugen
+.config/hypr/colors.conf
+.config/kitty/matugen-colors.conf
+.config/waybar/colors.css
+
+# Ignorar historial de bash
+.zsh_history
+.bash_history
